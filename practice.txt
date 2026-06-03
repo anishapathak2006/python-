@@ -1,0 +1,4 @@
+hi  everyone i am anisha.
+ i am learning fileI/O.
+using c++ .
+ i like c++

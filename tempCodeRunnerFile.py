@@ -1,0 +1,6 @@
+first=int(input("enter first no:"))
+second=int(input("enter second no:"))
+print("average= ", (first+second)/2)
+a=int(input("enter a: "))
+b=int(input("enter b: "))
+print(a>=b)

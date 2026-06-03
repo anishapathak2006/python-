@@ -32,12 +32,13 @@
 # print(area)
 
 #arithametic operator
-# a=3
-# b=5
+a=3
+b=5
 # print(a+b)
 # print(a-b)
 # print(a*b)
 # print(a/b)
+# print(a//b)
 # print(a%b)
 # print(a**b)
 
@@ -49,8 +50,9 @@
 # print(a>=b)
 # print(a<=b)
 
-# assignment operator
-num =18
+
+ # assignment operator
+# num =18
 #num=num+20
 #num+=20
 # print("num :",num)
@@ -122,9 +124,9 @@ num =18
 # area=side*side #side**2
 # print("area of square=",area)
 
-# first=int(input("enter first no:"))
-# second=int(input("enter second no:"))
-# print("average= ", (first+second)/2)
+first=int(input("enter first no:"))
+second=int(input("enter second no:"))
+print("average= ", (first+second)/2)
 a=int(input("enter a: "))
 b=int(input("enter b: "))
 print(a>=b)
